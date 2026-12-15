@@ -1,4 +1,4 @@
-# Agile-team-Mini-Project
+Cafe management
 This project is developed as part of an agile practical assignment to understand team collaboration and version control
 ## team Member
 1. Student A
